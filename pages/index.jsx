@@ -135,7 +135,7 @@ export default function Home() {
           <div>
             <Pill icon={ShieldCheck}>Maîtriser l’humidité</Pill>
             <h1 className="mt-4 text-3xl font-extrabold tracking-tight sm:text-5xl">
-              HUMITEK — Recherche de fuites, infiltrations, diagnostic humidité
+              Recherche de fuites, infiltrations, diagnostic humidité
             </h1>
             <p className="mt-4 max-w-xl text-lg text-slate-600">
               Experts en pathologies du bâtiment. Diagnostic précis et solutions adaptées, en toute indépendance.
